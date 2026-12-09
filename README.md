@@ -7,7 +7,7 @@
 └─────────────────────────────────────────────┘
 ```
 
-I'm **Aditya**, a computer science student interested in cybersecurity, systems programming and building software that does something interesting.
+I'm **alienworld**, a computer science student interested in cybersecurity, systems programming and building software that does something interesting.
 
 I like figuring out how things work, where they break, and whether I can build something better. Occasionally, this results in a perfectly reasonable side project becoming an unreasonable engineering problem.
 
